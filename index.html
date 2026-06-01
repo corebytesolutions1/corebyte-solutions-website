@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Corebyte Solutions – Enterprise software for Customs, CFS, ICD, and global trade. Based in Ludhiana, India."/>
+  <meta name="keywords" content="customs software, CFS software, ICD software, container freight station, inland container depot, import export software, Ludhiana, India"/>
+  <meta property="og:title" content="Corebyte Solutions – Enterprise Trade & Logistics Software"/>
+  <meta property="og:description" content="High-end custom software for Customs, CFS, ICD, Import/Export operations."/>
+  <title>Corebyte Solutions | Enterprise Software & Trade Technology</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- EmailJS -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⬡</text></svg>"/>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">CB</div>
+      <div class="preloader-bar"><span></span></div>
+      <p>Initializing Systems...</p>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">COREBYTE<span class="logo-accent">.</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#trade" class="nav-link">Trade</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#contact" class="btn-nav-cta">Get a Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-noise"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-eyebrow">
+        <span class="dot-pulse"></span>
+        Ludhiana, India &nbsp;·&nbsp; Global Reach
+      </div>
+      <h1 class="hero-title">
+        <span class="line">Enterprise Software</span>
+        <span class="line accent-line">Built for</span>
+        <span class="line">Global Trade.</span>
+      </h1>
+      <p class="hero-sub">
+        Corebyte Solutions engineers precision software for Customs, Container Freight Stations, Inland Container Depots, and end-to-end import–export operations — where compliance meets performance.
+      </p>
+      <div class="hero-ctas">
+        <a href="#products" class="btn-primary">Explore Products <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-ghost">Talk to an Expert</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Deployments</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Client Retention</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="24">0</span><span class="stat-plus">/7</span>
+          <span class="stat-label">Support</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee Band -->
+  <div class="marquee-band">
+    <div class="marquee-track">
+      <span>Customs Management</span><span class="sep">◆</span>
+      <span>CFS Software</span><span class="sep">◆</span>
+      <span>ICD Solutions</span><span class="sep">◆</span>
+      <span>Import &amp; Export</span><span class="sep">◆</span>
+      <span>Scrap Import</span><span class="sep">◆</span>
+      <span>Furniture Export</span><span class="sep">◆</span>
+      <span>Compliance Tools</span><span class="sep">◆</span>
+      <span>Trade Documentation</span><span class="sep">◆</span>
+      <span>Container Tracking</span><span class="sep">◆</span>
+      <span>Customs Management</span><span class="sep">◆</span>
+      <span>CFS Software</span><span class="sep">◆</span>
+      <span>ICD Solutions</span><span class="sep">◆</span>
+      <span>Import &amp; Export</span><span class="sep">◆</span>
+      <span>Scrap Import</span><span class="sep">◆</span>
+      <span>Furniture Export</span><span class="sep">◆</span>
+      <span>Compliance Tools</span><span class="sep">◆</span>
+      <span>Trade Documentation</span><span class="sep">◆</span>
+      <span>Container Tracking</span><span class="sep">◆</span>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content" data-reveal>
+          <span class="section-eyebrow">About Us</span>
+          <h2 class="section-title">Precision Engineering<br/>for Complex Trade</h2>
+          <p class="about-lead">Corebyte Solutions is a Ludhiana-based enterprise software firm specializing in the complete digitization of international trade and logistics operations.</p>
+          <p class="about-body">Founded with a singular vision — to bring Silicon-Valley-grade software to the complex, regulation-heavy world of Indian and global trade — we deliver robust, scalable, and deeply compliant solutions that empower businesses to operate with speed, accuracy, and confidence.</p>
+          <p class="about-body">From a single CFS operator to a nationwide ICD network, our deployments run silently in the background of operations that move billions in goods every year.</p>
+          <div class="about-badges">
+            <div class="badge"><i class="fas fa-shield-alt"></i> ISO Compliant Architecture</div>
+            <div class="badge"><i class="fas fa-globe"></i> Multi-Port Ready</div>
+            <div class="badge"><i class="fas fa-lock"></i> Secure & Encrypted</div>
+          </div>
+        </div>
+        <div class="about-visual" data-reveal-right>
+          <div class="about-card-stack">
+            <div class="acard acard-1">
+              <i class="fas fa-server"></i>
+              <h4>Custom-Built Systems</h4>
+              <p>Every solution is engineered to the client's operational blueprint.</p>
+            </div>
+            <div class="acard acard-2">
+              <i class="fas fa-chart-network"></i>
+              <h4>Integrated Ecosystem</h4>
+              <p>Seamless API bridges across customs, logistics and banking portals.</p>
+            </div>
+            <div class="acard acard-3">
+              <i class="fas fa-headset"></i>
+              <h4>24/7 White-Glove Support</h4>
+              <p>Dedicated engineers on call. No tickets. No delays.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services section section-dark">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">Our Services</span>
+        <h2 class="section-title">End-to-End Software<br/>Capabilities</h2>
+        <p class="section-desc">From greenfield custom development to turnkey deployable platforms, we cover the full spectrum of trade-tech requirements.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-reveal>
+          <div class="sc-icon"><i class="fas fa-file-invoice"></i></div>
+          <h3>Custom Software Development</h3>
+          <p>Bespoke enterprise applications designed around your workflow, compliance requirements, and scale — built from first principles.</p>
+          <ul class="sc-list">
+            <li>Requirement analysis & architecture</li>
+            <li>Agile, milestone-driven delivery</li>
+            <li>Post-go-live support & iterations</li>
+          </ul>
+          <a href="#contact" class="sc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card featured" data-reveal>
+          <div class="featured-badge">Most Popular</div>
+          <div class="sc-icon"><i class="fas fa-boxes-stacked"></i></div>
+          <h3>CFS & ICD Platform Suite</h3>
+          <p>Complete container lifecycle management — from vessel arrival to final delivery — in one integrated platform built for Indian customs regulations.</p>
+          <ul class="sc-list">
+            <li>ICEGATE & EDI Integration</li>
+            <li>Gate-in/out automation</li>
+            <li>Examination & stuffing modules</li>
+          </ul>
+          <a href="#contact" class="sc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="sc-icon"><i class="fas fa-ship"></i></div>
+          <h3>Import–Export Management</h3>
+          <p>Streamlined digital workflows for documentation, duty calculation, shipping bills, BOE, and regulatory compliance across all commodity classes.</p>
+          <ul class="sc-list">
+            <li>Bill of Entry automation</li>
+            <li>Shipping bill processing</li>
+            <li>Duty drawback management</li>
+          </ul>
+          <a href="#contact" class="sc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="sc-icon"><i class="fas fa-gavel"></i></div>
+          <h3>Customs Compliance Tools</h3>
+          <p>Real-time regulatory updates, HS code management, tariff classification, and risk assessment modules to stay always-compliant.</p>
+          <ul class="sc-list">
+            <li>HS code database & search</li>
+            <li>Tariff & duty calculators</li>
+            <li>Regulatory alerts engine</li>
+          </ul>
+          <a href="#contact" class="sc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="sc-icon"><i class="fas fa-warehouse"></i></div>
+          <h3>Warehouse Management</h3>
+          <p>Bonded warehouse and in-house inventory systems with real-time location tracking, FIFO controls, and automated billing.</p>
+          <ul class="sc-list">
+            <li>Slot & location management</li>
+            <li>Real-time inventory valuation</li>
+            <li>Automated demurrage billing</li>
+          </ul>
+          <a href="#contact" class="sc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="sc-icon"><i class="fas fa-plug"></i></div>
+          <h3>System Integration</h3>
+          <p>Connecting your existing ERP, banking, shipping line, and government portals into a single, frictionless data ecosystem.</p>
+          <ul class="sc-list">
+            <li>ICEGATE / DGFT API bridges</li>
+            <li>Shipping line EDI integration</li>
+            <li>ERP & accounting sync</li>
+          </ul>
+          <a href="#contact" class="sc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">Our Products</span>
+        <h2 class="section-title">Ready-to-Deploy<br/>Software Platforms</h2>
+        <p class="section-desc">Battle-tested, regulation-ready platforms that go live in weeks, not months.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card" data-reveal>
+          <div class="pc-header">
+            <div class="pc-icon-wrap" style="--c:#00d4ff"><i class="fas fa-anchor"></i></div>
+            <div class="pc-tag">Flagship</div>
+          </div>
+          <h3>CoreCFS Pro</h3>
+          <p class="pc-sub">Container Freight Station Management</p>
+          <p>The industry's most comprehensive CFS platform with end-to-end container lifecycle management, ICEGATE integration, and automated billing.</p>
+          <div class="pc-features">
+            <span><i class="fas fa-check"></i> Container Tracking</span>
+            <span><i class="fas fa-check"></i> Gate Automation</span>
+            <span><i class="fas fa-check"></i> Customs Exam Module</span>
+            <span><i class="fas fa-check"></i> Revenue Reporting</span>
+            <span><i class="fas fa-check"></i> Mobile App Included</span>
+            <span><i class="fas fa-check"></i> ICEGATE EDI Ready</span>
+          </div>
+          <a href="#contact" class="btn-product">Request Demo</a>
+        </div>
+        <div class="product-card" data-reveal>
+          <div class="pc-header">
+            <div class="pc-icon-wrap" style="--c:#ff6b35"><i class="fas fa-train"></i></div>
+            <div class="pc-tag">Enterprise</div>
+          </div>
+          <h3>CoreICD Suite</h3>
+          <p class="pc-sub">Inland Container Depot Management</p>
+          <p>A full-spectrum ICD management suite handling train arrivals, container stuffing/de-stuffing, customs examination, and delivery order issuance.</p>
+          <div class="pc-features">
+            <span><i class="fas fa-check"></i> Train Arrival Management</span>
+            <span><i class="fas fa-check"></i> Stuffing/Destuffing</span>
+            <span><i class="fas fa-check"></i> DO Management</span>
+            <span><i class="fas fa-check"></i> Railway Billing</span>
+            <span><i class="fas fa-check"></i> Multi-Location</span>
+            <span><i class="fas fa-check"></i> Advanced Analytics</span>
+          </div>
+          <a href="#contact" class="btn-product">Request Demo</a>
+        </div>
+        <div class="product-card" data-reveal>
+          <div class="pc-header">
+            <div class="pc-icon-wrap" style="--c:#7c3aed"><i class="fas fa-globe-asia"></i></div>
+            <div class="pc-tag">All-in-One</div>
+          </div>
+          <h3>TradeCore 360</h3>
+          <p class="pc-sub">Import &amp; Export Operations Platform</p>
+          <p>Complete import–export lifecycle from pre-shipment documentation through customs clearance to final delivery, with duty optimization built in.</p>
+          <div class="pc-features">
+            <span><i class="fas fa-check"></i> Bill of Entry / Shipping Bill</span>
+            <span><i class="fas fa-check"></i> Duty Calculator</span>
+            <span><i class="fas fa-check"></i> Bank Realization</span>
+            <span><i class="fas fa-check"></i> Drawback Tracking</span>
+            <span><i class="fas fa-check"></i> HS Code Manager</span>
+            <span><i class="fas fa-check"></i> Document Vault</span>
+          </div>
+          <a href="#contact" class="btn-product">Request Demo</a>
+        </div>
+        <div class="product-card" data-reveal>
+          <div class="pc-header">
+            <div class="pc-icon-wrap" style="--c:#10b981"><i class="fas fa-file-contract"></i></div>
+            <div class="pc-tag">Compliance</div>
+          </div>
+          <h3>CoreCompliance</h3>
+          <p class="pc-sub">Customs Regulatory Intelligence</p>
+          <p>Stay ahead of every regulatory change with intelligent compliance monitoring, automated HS classification, and audit-ready reporting.</p>
+          <div class="pc-features">
+            <span><i class="fas fa-check"></i> Live Regulatory Feed</span>
+            <span><i class="fas fa-check"></i> Tariff AI Classifier</span>
+            <span><i class="fas fa-check"></i> Risk Scoring</span>
+            <span><i class="fas fa-check"></i> Audit Trail</span>
+            <span><i class="fas fa-check"></i> Penalty Alerts</span>
+            <span><i class="fas fa-check"></i> CBIC Notifications</span>
+          </div>
+          <a href="#contact" class="btn-product">Request Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trade Section -->
+  <section id="trade" class="trade section section-dark">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">Trade & Commerce</span>
+        <h2 class="section-title">Import. Export.<br/>Powered by Corebyte.</h2>
+        <p class="section-desc">Beyond software — we facilitate and power compliant, efficient international trade across multiple commodity categories.</p>
+      </div>
+      <div class="trade-grid">
+        <div class="trade-side" data-reveal>
+          <div class="trade-label import">
+            <i class="fas fa-arrow-circle-down"></i> IMPORT
+          </div>
+          <div class="trade-item">
+            <div class="ti-icon"><i class="fas fa-recycle"></i></div>
+            <div>
+              <h4>All Categories of Scrap</h4>
+              <p>Metal scrap, plastic scrap, paper scrap, e-waste, rubber scrap — fully compliant with DGFT & CPCB regulations. ISRI grading supported.</p>
+              <div class="ti-tags"><span>Ferrous</span><span>Non-Ferrous</span><span>Mixed</span><span>E-Waste</span></div>
+            </div>
+          </div>
+          <div class="trade-item">
+            <div class="ti-icon"><i class="fas fa-industry"></i></div>
+            <div>
+              <h4>Industrial Raw Materials</h4>
+              <p>Secondary raw materials and industrial inputs with full customs duty optimization, pre-import licenses, and CIF valuations.</p>
+              <div class="ti-tags"><span>Metals</span><span>Polymers</span><span>Alloys</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="trade-divider" data-reveal>
+          <div class="globe-ring">
+            <i class="fas fa-globe"></i>
+          </div>
+          <div class="td-line"></div>
+          <span>COREBYTE TRADE</span>
+          <div class="td-line"></div>
+        </div>
+        <div class="trade-side" data-reveal>
+          <div class="trade-label export">
+            <i class="fas fa-arrow-circle-up"></i> EXPORT
+          </div>
+          <div class="trade-item">
+            <div class="ti-icon"><i class="fas fa-couch"></i></div>
+            <div>
+              <h4>Furniture &amp; Home Furnishings</h4>
+              <p>Wooden, metal, cane and upholstered furniture for global markets. GSP/FTA documentation and packaging compliance managed end-to-end.</p>
+              <div class="ti-tags"><span>Wooden</span><span>Cane</span><span>Upholstered</span><span>Metal</span></div>
+            </div>
+          </div>
+          <div class="trade-item">
+            <div class="ti-icon"><i class="fas fa-box-open"></i></div>
+            <div>
+              <h4>Household Items &amp; FMCG</h4>
+              <p>Miscellaneous consumer goods, decor, kitchenware, and personal effects shipped under appropriate HS codes with proper packing lists.</p>
+              <div class="ti-tags"><span>Decor</span><span>Kitchenware</span><span>Consumer</span></div>
+            </div>
+          </div>
+          <div class="trade-item">
+            <div class="ti-icon"><i class="fas fa-utensils"></i></div>
+            <div>
+              <h4>Food Items &amp; Agri Products</h4>
+              <p>Packaged foods, spices, grains, and processed agri products — FSSAI, APEDA, and phytosanitary compliance fully managed.</p>
+              <div class="ti-tags"><span>Spices</span><span>Grains</span><span>Processed</span><span>Organic</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trade-cta-band" data-reveal>
+        <p>All trade activities are conducted with full regulatory compliance under applicable DGFT, CBIC, FSSAI, and international trade laws.</p>
+        <a href="#contact" class="btn-primary">Discuss Your Trade Requirements</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section class="whyus section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-eyebrow">Why Corebyte</span>
+        <h2 class="section-title">The Corebyte<br/>Advantage</h2>
+      </div>
+      <div class="whyus-grid">
+        <div class="wu-card" data-reveal>
+          <div class="wu-num">01</div>
+          <i class="fas fa-code-branch wu-icon"></i>
+          <h4>Domain-First Engineering</h4>
+          <p>Every engineer on our team understands customs law, CFS operations, and trade regulations — not just code. This depth means software that works in the real world.</p>
+        </div>
+        <div class="wu-card" data-reveal>
+          <div class="wu-num">02</div>
+          <i class="fas fa-bolt wu-icon"></i>
+          <h4>Fast Time-to-Deploy</h4>
+          <p>Our modular architecture means your system goes live faster. Typical CFS deployment: 4–6 weeks. Custom development: milestone-driven from Day 1.</p>
+        </div>
+        <div class="wu-card" data-reveal>
+          <div class="wu-num">03</div>
+          <i class="fas fa-sync-alt wu-icon"></i>
+          <h4>Always Up-to-Date</h4>
+          <p>Regulatory changes in India happen fast. Our compliance engine receives continuous updates so you're never caught off-guard by a policy shift.</p>
+        </div>
+        <div class="wu-card" data-reveal>
+          <div class="wu-num">04</div>
+          <i class="fas fa-expand-arrows-alt wu-icon"></i>
+          <h4>Built to Scale</h4>
+          <p>Whether you handle 100 containers a month or 10,000, our platforms scale on cloud infrastructure without re-implementation.</p>
+        </div>
+        <div class="wu-card" data-reveal>
+          <div class="wu-num">05</div>
+          <i class="fas fa-hand-holding-usd wu-icon"></i>
+          <h4>Transparent Pricing</h4>
+          <p>No hidden fees, no surprise charges. Fixed-price development contracts and modular SaaS licensing — you always know what you pay.</p>
+        </div>
+        <div class="wu-card" data-reveal>
+          <div class="wu-num">06</div>
+          <i class="fas fa-phone-alt wu-icon"></i>
+          <h4>Relationship-Driven Support</h4>
+          <p>A dedicated account engineer — not a call center. Direct access, direct accountability. We treat your business like our business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section section-dark">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 class="section-title">Let's Build Something<br/>Exceptional.</h2>
+          <p>Tell us about your requirements and we'll get back within 24 hours with a tailored proposal.</p>
+
+          <div class="contact-details">
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Headquarters</strong>
+                <span>Ludhiana, Punjab – 141001, India</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email Us</strong>
+                <span>info@corebytesolutions.com</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+91 98765 43210</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Business Hours</strong>
+                <span>Mon–Sat: 9:00 AM – 7:00 PM IST</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-reveal-right>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="from_name">Full Name *</label>
+                <input type="text" id="from_name" name="from_name" placeholder="John Doe" required/>
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Your Company Ltd."/>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="from_email">Email Address *</label>
+                <input type="email" id="from_email" name="from_email" placeholder="john@company.com" required/>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interest *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option>CFS Software (CoreCFS Pro)</option>
+                <option>ICD Software (CoreICD Suite)</option>
+                <option>Import-Export Platform (TradeCore 360)</option>
+                <option>Compliance Tools (CoreCompliance)</option>
+                <option>Custom Software Development</option>
+                <option>Import Consultation (Scrap / Materials)</option>
+                <option>Export Consultation (Furniture / Food / Misc)</option>
+                <option>System Integration</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Describe your requirements, scale of operations, and any specific features you need..." required></textarea>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" id="consent" name="consent" required/>
+              <label for="consent">I agree to be contacted by Corebyte Solutions regarding my enquiry.</label>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-text">Send Message <i class="fas fa-paper-plane"></i></span>
+              <span class="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div id="formSuccess" class="form-message success" style="display:none">
+              <i class="fas fa-check-circle"></i> Message sent successfully! We'll respond within 24 hours.
+            </div>
+            <div id="formError" class="form-message error" style="display:none">
+              <i class="fas fa-exclamation-circle"></i> Something went wrong. Please email us directly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon">⬡</span>
+            <span class="logo-text">COREBYTE<span class="logo-accent">.</span></span>
+          </a>
+          <p>Enterprise software and trade solutions for the modern global economy. Built in India. Deployed worldwide.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Software Products</h5>
+          <ul>
+            <li><a href="#products">CoreCFS Pro</a></li>
+            <li><a href="#products">CoreICD Suite</a></li>
+            <li><a href="#products">TradeCore 360</a></li>
+            <li><a href="#products">CoreCompliance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Custom Development</a></li>
+            <li><a href="#services">System Integration</a></li>
+            <li><a href="#services">Compliance Tools</a></li>
+            <li><a href="#services">Warehouse Management</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Trade</h5>
+          <ul>
+            <li><a href="#trade">Scrap Import</a></li>
+            <li><a href="#trade">Furniture Export</a></li>
+            <li><a href="#trade">Food Export</a></li>
+            <li><a href="#trade">Household Items Export</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Corebyte Solutions. All rights reserved. | Ludhiana, Punjab, India</span>
+        <span>GST: XXXXXXXXXXXXXX | CIN: UXXXXXXXXXXXXXXX</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919876543210?text=Hello%20Corebyte%20Solutions%2C%20I%27m%20interested%20in%20your%20services." 
+     class="whatsapp-fab" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
